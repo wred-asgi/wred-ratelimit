@@ -1,6 +1,6 @@
 # wred-ratelimit
 
-Async per-handler quotas using `limits`. Python 3.11+, Wred 0.13–0.15.
+Async per-handler quotas using `limits`. Python 3.11+, Wred 0.13–0.16.
 
 ```sh
 pip install 'wred-ratelimit[redis]'
